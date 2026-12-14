@@ -1,0 +1,17 @@
+{
+  "entries": {
+    "overview.md": {
+      "source_sha256": "ebdb7f67f81cb5034f8fc2375420cbfad7f304f3b7b5c9651943039c13e591c8",
+      "source_text": "# Overview\n\nWidget is a fictional command used to demonstrate documentation review.\n",
+      "target_sha256": "ade63a697e538d41ddac64587cf41dd935ddd3301e6257c4f9623d890b1abb3e"
+    },
+    "quickstart.md": {
+      "source_sha256": "66e5d034c6700aad524382e49726ca757ddebe5405a2654e4c48294cf503e69b",
+      "source_text": "# Quickstart\n\nRun the fictional Widget command:\n\n```sh\npython widget.py --mode legacy\n```\n",
+      "target_sha256": "c460e4b69945cd26e78881b329645b11b0cf0ab4197588091d3a3a7f74893cd5"
+    }
+  },
+  "source": "docs/en",
+  "target": "docs/zh",
+  "version": 1
+}
