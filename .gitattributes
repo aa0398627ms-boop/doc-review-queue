@@ -1,0 +1,11 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.mdx text eol=lf
+*.json text eol=lf
+MANIFEST.in text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf

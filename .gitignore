@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+demo-report.*
+translation-review.md
+translation-review.json
+..doc-review-state.json.*.tmp

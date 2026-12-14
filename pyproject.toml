@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-review-queue"
+dynamic = ["version"]
+description = "An explicit source-review queue for manually translated Markdown"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["markdown", "localization", "documentation", "translation", "review"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Documentation",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/aa0398627ms-boop/doc-review-queue"
+Issues = "https://github.com/aa0398627ms-boop/doc-review-queue/issues"
+Changelog = "https://github.com/aa0398627ms-boop/doc-review-queue/blob/main/CHANGELOG.md"
+
+[project.scripts]
+doc-review-queue = "doc_review_queue.cli:main"
+
+[tool.setuptools]
+packages = ["doc_review_queue"]
+
+[tool.setuptools.dynamic]
+version = {attr = "doc_review_queue.__version__"}

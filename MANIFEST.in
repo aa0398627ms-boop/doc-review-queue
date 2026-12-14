@@ -1,0 +1,5 @@
+include README.zh-CN.md CHANGELOG.md CONTRIBUTING.md VALIDATION.md
+include doc-review.toml .doc-review-state.json
+recursive-include docs *.md
+recursive-include examples/demo *.md
+include examples/demo/doc-review.toml examples/demo/.doc-review-state.json
