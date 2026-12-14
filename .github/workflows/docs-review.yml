@@ -1,0 +1,29 @@
+name: Documentation review report
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "docs/en/**"
+      - "docs/zh/**"
+      - "doc-review.toml"
+      - ".doc-review-state.json"
+      - "doc_review_queue/**"
+      - ".github/workflows/docs-review.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Show review queue in the job summary
+        run: python -m doc_review_queue status --format markdown >> "$GITHUB_STEP_SUMMARY"
